@@ -1,0 +1,4 @@
+{ "steps": [
+  { "step": "activatePlugin", "pluginPath": "ic-site-core/ic-site-core.php" },
+  { "step": "activatePlugin", "pluginPath": "test-site/test-site.php" }
+] }
